@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { Calculator, Info, Scale, ArrowRight, RefreshCcw, CheckCircle2 } from 'lucide-react';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
+
 import { useLocalStorage } from '@/hooks/useLocalStorage';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -201,9 +201,7 @@ export default function BMICalculator() {
                 )}
               </div>
 
-              <div className="pt-4">
-                <AdPlaceholder size="banner" />
-              </div>
+              
             </CardContent>
           </Card>
 
@@ -294,9 +292,7 @@ export default function BMICalculator() {
                   </div>
                 )}
               </CardContent>
-              <div className="p-6 border-t border-border bg-muted/20">
-                <AdPlaceholder size="rectangle" />
-              </div>
+              
             </Card>
           </motion.div>
         </div>
@@ -358,9 +354,7 @@ export default function BMICalculator() {
         </div>
       </section>
 
-      <div className="mt-16">
-        <AdPlaceholder size="leaderboard" />
-      </div>
+      
     </div>
   );
 }

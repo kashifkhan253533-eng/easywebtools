@@ -5,7 +5,6 @@ import { NavLink } from 'react-router-dom';
 import { ROUTE_PATHS } from '@/lib/index';
 import { FEATURED_TOOLS, SAMPLE_BLOG_POSTS, TESTIMONIALS } from '@/data/index';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { ToolCard } from '@/components/ToolCard';
 import { BlogCard } from '@/components/BlogCard';
 import { IMAGES } from '@/assets/images';
@@ -75,10 +74,7 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Ad Space Top */}
-      <div className="container mx-auto px-4 py-8">
-        <AdPlaceholder size="leaderboard" className="mx-auto" />
-      </div>
+      
 
       {/* Tools Section */}
       <section id="tools" className="py-20 bg-secondary/30">
@@ -117,10 +113,7 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Ad Space Middle */}
-      <div className="container mx-auto px-4 py-12">
-        <AdPlaceholder size="banner" className="mx-auto" />
-      </div>
+     
 
       {/* Blog Section */}
       <section id="blog" className="py-20">
@@ -222,10 +215,7 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Ad Space Bottom */}
-      <div className="container mx-auto px-4 py-12">
-        <AdPlaceholder size="rectangle" className="mx-auto" />
-      </div>
+      
 
       {/* Final CTA */}
       <section className="py-20">

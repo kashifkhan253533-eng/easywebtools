@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
+
 import { useLocalStorage } from '@/hooks/useLocalStorage';
 import { 
   FileText, 
@@ -103,7 +103,7 @@ export default function WordCounter() {
             </p>
           </div>
 
-          <AdPlaceholder size="banner" className="my-4" />
+          
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Main Input Area */}
@@ -226,7 +226,7 @@ export default function WordCounter() {
                   </div>
                 </div>
 
-                <AdPlaceholder size="rectangle" className="mt-8" />
+                
               </Card>
             </div>
           </div>

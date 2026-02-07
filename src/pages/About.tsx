@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Target, Users, ShieldCheck, Award, CheckCircle, ArrowRight } from "lucide-react";
 import { SEOHead } from "@/components/SEOHead";
-import { AdPlaceholder } from "@/components/AdPlaceholder";
+
 import { IMAGES } from "@/assets/images";
 
 export default function About() {
@@ -66,10 +66,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Ad Placement Top */}
-      <div className="container mx-auto px-4 py-8 flex justify-center">
-        <AdPlaceholder size="leaderboard" className="max-w-full" />
-      </div>
+     
 
       {/* Mission & Vision */}
       <section className="py-16 bg-card">
@@ -134,10 +131,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Ad Placement Bottom */}
-      <div className="container mx-auto px-4 py-8 flex justify-center">
-        <AdPlaceholder size="rectangle" className="max-w-full" />
-      </div>
+     
 
       {/* Contact CTA */}
       <section className="py-20">

@@ -1,6 +1,5 @@
 import React, { useState, useMemo } from 'react';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { useLocalStorage } from '@/hooks/useLocalStorage';
 import { 
   Calculator, 
@@ -103,7 +102,7 @@ export default function LoanCalculator() {
         </p>
       </div>
 
-      <AdPlaceholder size="banner" className="mb-12" />
+      
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         {/* Inputs Section */}
@@ -199,7 +198,7 @@ export default function LoanCalculator() {
             </CardContent>
           </Card>
 
-          <AdPlaceholder size="rectangle" className="mx-auto" />
+          
         </div>
 
         {/* Results Section */}
@@ -374,10 +373,7 @@ export default function LoanCalculator() {
         </div>
       </div>
 
-      <div className="mt-16">
-        <AdPlaceholder size="banner" />
-      </div>
-
+      
       <div className="mt-24 text-center space-y-4">
         <h3 className="text-2xl font-bold">Need More Financial Tools?</h3>
         <p className="text-muted-foreground mb-8">Check out our other calculators to help you manage your budget and health.</p>

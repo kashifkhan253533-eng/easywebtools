@@ -5,7 +5,6 @@ import * as z from 'zod';
 import { Mail, MapPin, Phone, Send, CheckCircle2, MessageSquare, Globe } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -43,10 +42,7 @@ export default function Contact() {
         keywords="contact us, support, feedback, customer service, help desk"
       />
 
-      {/* Top Ad Unit */}
-      <div className="container mx-auto px-4 py-6 flex justify-center">
-        <AdPlaceholder size="leaderboard" className="max-w-full" />
-      </div>
+     
 
       <main className="container mx-auto px-4 py-12">
         <div className="max-w-5xl mx-auto">
@@ -123,9 +119,7 @@ export default function Contact() {
                 </CardContent>
               </Card>
 
-              <div className="hidden lg:block">
-                <AdPlaceholder size="rectangle" />
-              </div>
+              
             </div>
 
             {/* Contact Form */}
@@ -242,10 +236,7 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Bottom Ad Unit */}
-          <div className="mt-16 flex justify-center">
-            <AdPlaceholder size="banner" />
-          </div>
+         
 
           {/* FAQ Preview or Secondary Info */}
           <div className="mt-20 pt-16 border-t border-border">

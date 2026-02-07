@@ -12,7 +12,6 @@ import {
   FileWarning
 } from 'lucide-react';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { Button } from '@/components/ui/button';
 import { Slider } from '@/components/ui/slider';
 import { Card } from '@/components/ui/card';
@@ -167,7 +166,7 @@ export default function ImageConverter() {
             </p>
           </div>
 
-          <AdPlaceholder size="banner" className="mb-8" />
+         
 
           {/* Tool Section */}
           <Card className="p-6 md:p-8 border-border bg-card shadow-sm mb-8">
@@ -315,7 +314,7 @@ export default function ImageConverter() {
             </div>
           </Card>
 
-          <AdPlaceholder size="rectangle" className="mb-12" />
+         
 
           {/* Informational Content Section (SEO Optimization) */}
           <article className="prose prose-slate max-w-none dark:prose-invert">
@@ -353,7 +352,7 @@ export default function ImageConverter() {
               <li>Download your optimized images individually or save them all at once.</li>
             </ol>
 
-            <AdPlaceholder size="leaderboard" className="mt-8" />
+            
           </article>
         </div>
       </div>

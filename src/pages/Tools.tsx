@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { Search, Filter, X, LayoutGrid } from 'lucide-react';
 import { TOOLS_DATA, Tool } from '@/lib/index';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
+
 import { ToolCard } from '@/components/ToolCard';
 import { motion, AnimatePresence } from 'framer-motion';
 import { springPresets, fadeInUp, staggerContainer, staggerItem } from '@/lib/motion';
@@ -103,10 +103,7 @@ export default function Tools() {
       </div>
 
       <main className="container mx-auto px-4 py-12">
-        {/* Top Ad Unit */}
-        <div className="mb-12 flex justify-center">
-          <AdPlaceholder size="leaderboard" className="max-w-full" />
-        </div>
+        
 
         {/* Tools Grid */}
         {filteredTools.length > 0 ? (
@@ -169,7 +166,7 @@ export default function Tools() {
             <div className="bg-accent/50 p-6 rounded-2xl border border-border sticky top-32">
               <h4 className="font-semibold mb-4 text-center text-sm uppercase tracking-wider text-muted-foreground">Sponsored</h4>
               <div className="flex justify-center">
-                <AdPlaceholder size="rectangle" />
+               
               </div>
             </div>
           </div>
@@ -178,7 +175,7 @@ export default function Tools() {
 
       {/* Floating Footer Ad Placeholder for Mobile */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 flex justify-center bg-white border-t border-border py-2">
-        <AdPlaceholder size="mobile" />
+       
       </div>
     </div>
   );

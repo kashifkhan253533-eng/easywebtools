@@ -2,7 +2,6 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Copy, RefreshCw, Shield, ShieldCheck, ShieldAlert, Check, Lock } from 'lucide-react';
 import { SEOHead } from '@/components/SEOHead';
-import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { useLocalStorage } from '@/hooks/useLocalStorage';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -226,7 +225,7 @@ export default function PasswordGenerator() {
             </CardContent>
           </Card>
 
-          <AdPlaceholder size="banner" className="my-8" />
+          
 
           <article className="prose prose-slate max-w-none">
             <h2 className="text-2xl font-bold">Why Secure Passwords Matter</h2>
@@ -264,7 +263,7 @@ export default function PasswordGenerator() {
             </CardContent>
           </Card>
 
-          <AdPlaceholder size="rectangle" />
+          
           
           <Card className="bg-primary text-primary-foreground">
             <CardContent className="p-6 space-y-4">
